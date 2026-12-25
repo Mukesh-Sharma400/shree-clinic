@@ -1,0 +1,94 @@
+{
+  "clinic": {
+    "name": { "en": "Shree Clinic", "hi": "श्री क्लिनिक", "mr": "श्री क्लिनिक" }
+  },
+  "doctor": {
+    "name": { "en": "Dr. Rinka S. Sharma", "hi": "डॉ. रिंका एस. शर्मा", "mr": "डॉ. रिंका एस. शर्मा" },
+    "designation": { "en": "General Physician and Surgeon", "hi": "जनरल फिजिशियन एवं सर्जन", "mr": "जनरल फिजिशियन आणि सर्जन" },
+    "qualifications": { "en": "BAMS", "hi": "बी.ए.एम.एस.", "mr": "बी.ए.एम.एस." },
+    "registration_no": "I-93596-A"
+  },
+  "contact": {
+    "phone": "8097097711",
+    "whatsapp": "8097097711",
+    "email": "",
+    "address": {
+      "en": ["Room No. 759, Sector 1", "Koperkhairane, Navi Mumbai"],
+      "hi": ["रूम नं. 759, सेक्टर 1", "कोपरखैरणे, नवी मुंबई"],
+      "mr": ["रूम नं. 759, सेक्टर 1", "कोपरखैरणे, नवी मुंबई"]
+    },
+    "timings": { "en": "", "hi": "", "mr": "" }
+  },
+  "payment": {
+    "upi_id": "",
+    "qr_image": ""
+  },
+  "board": {
+    "horizontal_inches": [96, 36],
+    "vertical_inches": [24, 48]
+  },
+  "theme": {
+    "baby_blue": "#89CFF0",
+    "pale_blue": "#EAF6FD",
+    "deep_blue": "#2478AD",
+    "ink": "#0B3B75",
+    "red": "#E30B17",
+    "white": "#FFFFFF"
+  },
+  "services": [
+    { "en": "General consultation", "hi": "सामान्य स्वास्थ्य जाँच", "mr": "सामान्य आरोग्य तपासणी" },
+    { "en": "Fever, cold and cough", "hi": "बुखार, सर्दी और खाँसी", "mr": "ताप, सर्दी आणि खोकला" },
+    { "en": "Stomach and digestion", "hi": "पेट और पाचन की समस्याएँ", "mr": "पोट आणि पचनाच्या तक्रारी" },
+    { "en": "Body and joint pain", "hi": "बदन और जोड़ों का दर्द", "mr": "अंगदुखी आणि सांधेदुखी" },
+    { "en": "BP and sugar check", "hi": "बीपी और शुगर की जाँच", "mr": "बीपी आणि शुगर तपासणी" },
+    { "en": "Dressing for small wounds", "hi": "छोटे घावों की मरहम-पट्टी", "mr": "छोट्या जखमांचे ड्रेसिंग" },
+    { "en": "Ayurvedic treatment", "hi": "आयुर्वेदिक उपचार", "mr": "आयुर्वेदिक उपचार" },
+    { "en": "Diet and lifestyle advice", "hi": "आहार और जीवनशैली की सलाह", "mr": "आहार आणि जीवनशैली सल्ला" }
+  ],
+  "text": {
+    "headline": {
+      "en": "Your Health, Our Priority",
+      "hi": "आपकी सेहत, हमारी प्राथमिकता",
+      "mr": "तुमचं आरोग्य, आमचं प्राधान्य"
+    },
+    "services_title": { "en": "How we can help", "hi": "हमारी सेवाएँ", "mr": "आमच्या सेवा" },
+    "call": { "en": "Call the clinic", "hi": "क्लिनिक को फ़ोन करें", "mr": "क्लिनिकला फोन करा" },
+    "call_whatsapp": { "en": "Call or WhatsApp", "hi": "फ़ोन या व्हाट्सऐप करें", "mr": "फोन किंवा व्हॉट्सॲप करा" },
+    "reg_no": { "en": "Reg. No.", "hi": "पंजीकरण क्र.", "mr": "नोंदणी क्र." },
+    "patient": {
+      "en": ["Name", "Age", "Sex", "Date"],
+      "hi": ["नाम", "उम्र", "लिंग", "दिनांक"],
+      "mr": ["नाव", "वय", "लिंग", "दिनांक"]
+    },
+    "any_upi": { "en": "Pay with any UPI app", "hi": "किसी भी UPI ऐप से भुगतान करें", "mr": "कोणत्याही UPI ॲपने पैसे भरा" },
+    "show_payment": {
+      "en": "Please show us the confirmation after paying.",
+      "hi": "भुगतान के बाद कृपया हमें पुष्टि दिखाएँ।",
+      "mr": "पैसे भरल्यावर कृपया आम्हाला पुष्टी दाखवा."
+    },
+    "scan_to_pay": { "en": "Scan to pay", "hi": "स्कैन करके भुगतान करें", "mr": "स्कॅन करून पैसे भरा" }
+  },
+  "website": {
+    "url": "",
+    "text": {
+      "intro": { "en": "General and Ayurvedic care in Koperkhairane, Navi Mumbai.", "hi": "कोपरखैरणे, नवी मुंबई में सामान्य और आयुर्वेदिक उपचार।", "mr": "कोपरखैरणे, नवी मुंबई येथे सामान्य आणि आयुर्वेदिक उपचार." },
+      "visit": { "en": "Visit the clinic", "hi": "क्लिनिक में आएँ", "mr": "क्लिनिकला भेट द्या" },
+      "address": { "en": "Address", "hi": "पता", "mr": "पत्ता" },
+      "timings": { "en": "Timings", "hi": "समय", "mr": "वेळ" },
+      "email": { "en": "Email", "hi": "ईमेल", "mr": "ईमेल" },
+      "ask_timings": { "en": "Please call to ask about timings.", "hi": "समय जानने के लिए कृपया फ़ोन करें।", "mr": "वेळ जाणून घेण्यासाठी कृपया फोन करा." },
+      "call_short": { "en": "Call", "hi": "फ़ोन करें", "mr": "फोन करा" },
+      "whatsapp": { "en": "WhatsApp", "hi": "व्हाट्सऐप", "mr": "व्हॉट्सॲप" },
+      "directions": { "en": "Get directions", "hi": "रास्ता देखें", "mr": "रस्ता पहा" },
+      "language": { "en": "Language", "hi": "भाषा", "mr": "भाषा" },
+      "emergency": { "en": "In an emergency, call 108 for an ambulance or go to the nearest hospital.", "hi": "आपात स्थिति में एम्बुलेंस के लिए 108 पर कॉल करें या नज़दीकी अस्पताल जाएँ।", "mr": "आपत्कालीन परिस्थितीत रुग्णवाहिकेसाठी 108 वर कॉल करा किंवा जवळच्या रुग्णालयात जा." },
+      "made_by": { "en": "Website by", "hi": "वेबसाइट निर्माता:", "mr": "वेबसाइट निर्मिती:" }
+    }
+  },
+  "socials": {
+    "suggested_handle": "",
+    "google_business": "",
+    "instagram": "",
+    "facebook": ""
+  }
+}

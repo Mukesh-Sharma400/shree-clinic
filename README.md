@@ -1,38 +1,82 @@
-# Shree Clinic website
+# Shree Clinic
 
-The clinic's website in English, Hindi and Marathi, made with Next.js for Vercel.
+Website for **Shree Clinic**, the clinic of Dr. Rinka S. Sharma (BAMS) in Koperkhairane, Navi Mumbai.
 
-## Run it
+Patients can see the services, address and phone number in English, Hindi or Marathi, then call, send a WhatsApp message or get directions.
 
-Needs Node.js 24.
+![The first screen of Shree Clinic](./thumbnail.webp)
+
+**Live site:** [shree-clinic-rinka.vercel.app](https://shree-clinic-rinka.vercel.app)
+
+## Features
+
+- A page for each language: English at `/`, Hindi at `/hi` and Marathi at `/mr`
+- Call and WhatsApp buttons that stay at the bottom of the screen on phones
+- Laid out like the clinic's signboard, with the same logo, colours and font
+- Title, description and preview image in each language, for search results and shared links
+- A 404 page in all three languages
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org/) (App Router) with React 19 and TypeScript
+- Plain CSS, with Poppins via `next/font`
+- Deployed on [Vercel](https://vercel.com/) with Vercel Analytics
+
+There is no database, form or login, and no environment variables to set.
+
+## Getting Started
+
+**Requirements:** Node.js 24.x (see `engines` in `package.json`).
 
 ```bash
 npm install
 npm run dev
 ```
 
-Then open http://localhost:3000. Before putting it online, run `npm run lint`, `npm test` and `npm run build`.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Change something
+| Script          | Description                                                       |
+| --------------- | ----------------------------------------------------------------- |
+| `npm run dev`   | Start the development server                                      |
+| `npm run build` | Create a production build                                         |
+| `npm start`     | Serve the production build                                        |
+| `npm run lint`  | Run ESLint                                                        |
+| `npm test`      | Check translations, phone numbers and the web address              |
+| `npm run sync`  | Copy the clinic's details from the main folder (see below)        |
 
-- **Clinic details and text:** edit `clinic-data.json` in the main folder, not `src/data/clinic.json`. `npm run dev` and `npm run build` copy it here, or run `npm run sync`. Commit the copied file, because Vercel uses it.
-- **Page layout:** `src/app/[lang]/page.tsx`
-- **Styles:** `src/app/globals.css`
+## Project Structure
 
-## Put it on Vercel
+```
+public/                    Preview images for shared links
+scripts/sync.mjs           Copies the clinic's details into this project
+src/
+├── app/
+│   ├── [lang]/            The page and its layout, for all three languages
+│   ├── global-not-found.tsx   404 page
+│   ├── globals.css        All styles
+│   ├── sitemap.ts         Generates /sitemap.xml
+│   └── robots.ts          Generates /robots.txt
+├── components/Symbol.tsx  The heart and plus from the logo
+├── data/clinic.json       Clinic details and all text
+└── lib/                   Languages, links, font and colours
+tests/                     Checks on the clinic's details
+```
 
-1. Push this folder to a GitHub repository.
-2. In Vercel, choose **Add New > Project** and import it. If the repository holds the whole clinic folder, set **Root Directory** to `10-website`.
-3. Add your own web address under **Settings > Domains**, then put it in `website.url` in `clinic-data.json`, such as `https://example.com`, with no slash at the end.
+### Updating content
 
-After that, every push updates the site.
+All the text is in **`src/data/clinic.json`**: names, phone, address, timings, services and colours, with each text in `en`, `hi` and `mr`.
 
-## Adding more later
+That file is a copy. The original, `clinic-data.json`, is in the clinic's main folder, which isn't in this repository, and also makes the printed cards, boards and pamphlets. If you have that folder, edit the original. `npm run dev`, `npm run build` and `npm run sync` then update the copy. Without it, edit `src/data/clinic.json` directly.
 
-- **Another page,** such as clinic photos: add `src/app/[lang]/photos/page.tsx`.
-- **Forms or appointments:** add a server route in `src/app/api`. Keep passwords and keys in Vercel's environment variables, never in the code or `clinic-data.json`.
-- **Patient records:** don't keep them in this project. They need a secure system of their own.
+Commit `src/data/clinic.json` after a change, because Vercel builds from it.
 
-## Author
+## Deployment
 
-[Mukesh Sharma](https://mukesh-sharma.vercel.app/)
+Vercel updates the live site on every push to `main`.
+
+- **New web address:** add it in Vercel under **Settings > Domains**, then put it in `website.url` in the clinic's details, with `https://` and no slash at the end.
+- **Visitor numbers:** enable **Analytics** once in the Vercel project, then deploy again.
+
+## Credits
+
+Designed and developed by [Mukesh Sharma](https://mukesh-sharma.vercel.app/).

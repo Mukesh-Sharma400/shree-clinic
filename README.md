@@ -68,7 +68,9 @@ All the text is in **`src/data/clinic.json`**: names, phone, address, timings, s
 
 That file is a copy. The original, `clinic-data.json`, is in the clinic's main folder, which isn't in this repository, and also makes the printed cards, boards and pamphlets. If you have that folder, edit the original. `npm run dev`, `npm run build` and `npm run sync` then update the copy. Without it, edit `src/data/clinic.json` directly.
 
-Commit `src/data/clinic.json` after a change, because Vercel builds from it.
+The same commands also copy the site icon (`src/app/icon.svg`) and the preview images (`public/share-*.png`) from the main folder.
+
+After a change, commit every file the copy updated, because Vercel builds from them.
 
 ## Deployment
 

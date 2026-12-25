@@ -1,6 +1,5 @@
-/* The other colours come from the clinic's data file, through layout.tsx */
+/* The colours come from the clinic's data file, through lib/look.ts */
 :root {
-  --soft: #A6DBF4;
   --side: max(1.25rem,calc(50vw - 34rem));
   --tight: 1.08;
 }

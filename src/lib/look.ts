@@ -11,6 +11,7 @@ export const look = {
   style: {
     "--blue": theme.baby_blue,
     "--pale": theme.pale_blue,
+    "--soft": theme.soft_blue,
     "--deep": theme.deep_blue,
     "--ink": theme.ink,
     "--red": theme.red,

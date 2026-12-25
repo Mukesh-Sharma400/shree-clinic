@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
@@ -43,7 +44,10 @@ export default async function Layout({ children, params }: Props) {
   if (!isLang(lang)) notFound();
   return (
     <html lang={lang} {...look}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

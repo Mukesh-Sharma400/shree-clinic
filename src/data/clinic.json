@@ -69,7 +69,7 @@
     "scan_to_pay": { "en": "Scan to pay", "hi": "स्कैन करके भुगतान करें", "mr": "स्कॅन करून पैसे भरा" }
   },
   "website": {
-    "url": "",
+    "url": "https://shree-clinic-rinka.vercel.app",
     "text": {
       "intro": { "en": "General and Ayurvedic care in Koperkhairane, Navi Mumbai.", "hi": "कोपरखैरणे, नवी मुंबई में सामान्य और आयुर्वेदिक उपचार।", "mr": "कोपरखैरणे, नवी मुंबई येथे सामान्य आणि आयुर्वेदिक उपचार." },
       "visit": { "en": "Visit the clinic", "hi": "क्लिनिक में आएँ", "mr": "क्लिनिकला भेट द्या" },

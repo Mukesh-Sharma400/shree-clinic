@@ -1,11 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Poppins } from "next/font/google";
 import { notFound } from "next/navigation";
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { clinic, isLang, LANGS, pathFor, phoneText, SITE_URL } from "@/lib/clinic";
+import { look } from "@/lib/look";
 import "../globals.css";
-
-const poppins = Poppins({ subsets: ["latin", "devanagari"], weight: ["400", "700"], display: "swap" });
 
 type Props = { children: ReactNode; params: Promise<{ lang: string }> };
 
@@ -43,17 +41,8 @@ export async function generateMetadata({ params }: Omit<Props, "children">): Pro
 export default async function Layout({ children, params }: Props) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
-  const { theme } = clinic;
-  const colours = {
-    "--blue": theme.baby_blue,
-    "--pale": theme.pale_blue,
-    "--deep": theme.deep_blue,
-    "--ink": theme.ink,
-    "--red": theme.red,
-    "--white": theme.white,
-  } as CSSProperties;
   return (
-    <html lang={lang} className={poppins.className} style={colours}>
+    <html lang={lang} {...look}>
       <body>{children}</body>
     </html>
   );

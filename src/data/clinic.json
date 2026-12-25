@@ -82,6 +82,8 @@
       "directions": { "en": "Get directions", "hi": "रास्ता देखें", "mr": "रस्ता पहा" },
       "language": { "en": "Language", "hi": "भाषा", "mr": "भाषा" },
       "emergency": { "en": "In an emergency, call 108 for an ambulance or go to the nearest hospital.", "hi": "आपात स्थिति में एम्बुलेंस के लिए 108 पर कॉल करें या नज़दीकी अस्पताल जाएँ।", "mr": "आपत्कालीन परिस्थितीत रुग्णवाहिकेसाठी 108 वर कॉल करा किंवा जवळच्या रुग्णालयात जा." },
+      "not_found": { "en": "Page not found", "hi": "पेज नहीं मिला", "mr": "पान सापडले नाही" },
+      "go_home": { "en": "Go to the home page", "hi": "होम पेज पर जाएँ", "mr": "मुख्य पानावर जा" },
       "made_by": { "en": "Website by", "hi": "वेबसाइट निर्माता:", "mr": "वेबसाइट निर्मिती:" }
     }
   },

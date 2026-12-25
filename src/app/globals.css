@@ -227,6 +227,17 @@ section>h2 {
   border-color: var(--deep);
 }
 
+.lost {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 2.5rem 3rem;
+}
+
+.lost h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
 footer {
   background: var(--ink);
   color: var(--white);

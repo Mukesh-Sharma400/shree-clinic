@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Lets src/app/global-not-found.tsx replace the plain 404 page
+  experimental: { globalNotFound: true },
   // English lives at "/" rather than "/en"
   async rewrites() {
     return [{ source: "/", destination: "/en" }];

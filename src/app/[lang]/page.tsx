@@ -72,9 +72,8 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <div className="band">
           <div>
             <h2>{doctor.name[lang]}</h2>
-            <p>
-              {doctor.qualifications[lang]}, {doctor.designation[lang]}
-            </p>
+            <p>{doctor.qualifications[lang]}</p>
+            {doctor.designation[lang] && <p>{doctor.designation[lang]}</p>}
             {doctor.registration_no && (
               <p>
                 {text.reg_no[lang]}: {doctor.registration_no}

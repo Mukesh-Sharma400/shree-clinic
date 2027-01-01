@@ -5,7 +5,7 @@
   "doctor": {
     "name": { "en": "Dr. Rinka S. Sharma", "hi": "डॉ. रिंका एस. शर्मा", "mr": "डॉ. रिंका एस. शर्मा" },
     "designation": { "en": "General Physician and Surgeon", "hi": "जनरल फिजिशियन एवं सर्जन", "mr": "जनरल फिजिशियन आणि सर्जन" },
-    "qualifications": { "en": "BAMS", "hi": "बी.ए.एम.एस.", "mr": "बी.ए.एम.एस." },
+    "qualifications": { "en": "B.A.M.S, P.G.D.E.M.S", "hi": "बी.ए.एम.एस., पी.जी.डी.ई.एम.एस.", "mr": "बी.ए.एम.एस., पी.जी.डी.ई.एम.एस." },
     "registration_no": "I-93596-A"
   },
   "contact": {

@@ -1,6 +1,6 @@
 # Shree Clinic
 
-Website for **Shree Clinic**, the clinic of Dr. Rinka S. Sharma (BAMS) in Koperkhairane, Navi Mumbai.
+Website for **Shree Clinic**, the clinic of Dr. Rinka S. Sharma (B.A.M.S, P.G.D.E.M.S) in Koperkhairane, Navi Mumbai.
 
 Patients can see the services, address and phone number in English, Hindi or Marathi, then call, send a WhatsApp message or get directions.
 
